@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Call Form</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <link rel="stylesheet" href="call App.css">
+</head>
+<body>
+  <div class="stack-container"></div>
+
+  <div class="form-container">
+    <h2>New Call</h2>
+    <form id="callForm">
+      <label>Image URL</label>
+      <input required type="text" placeholder="https://example.com/photo.jpg" id="imageUrl">
+
+      <label>Full Name</label>
+      <input required type="text" placeholder="Enter full name" id="fullName">
+
+      <label>Home Town</label>
+      <input required type="text" placeholder="Enter home town" id="homeTown">
+
+      <label>Purpose</label>
+      <input required type="text" placeholder="e.g., Quick appointment note" id="purpose">
+
+      <label>Category</label>
+      <div class="category">
+        <label class="emergency">
+          <input type="radio" name="category" value="Emergency">
+          <span>Emergency</span>
+        </label>
+        <label class="important">
+          <input type="radio" name="category" value="Important">
+          <span>Important</span>
+        </label>
+        <label class="urgent">
+          <input type="radio" name="category" value="Urgent">
+          <span>Urgent</span>
+        </label>
+        <label class="norush">
+          <input type="radio" name="category" value="No Rush">
+          <span>No Rush</span>
+        </label>
+      </div>
+
+      <button type="submit"  class="btn create-btn">Create Note</button>
+      <button type="button" id="close-form" class="btn close-btn">Close</button>
+    </form>
+  </div>
+
+  <div class="note-container">
+    <div class="left-icons">
+      <div class="add"><button id="add"><i id="add1" class="fa-solid fa-plus"></i></button></div>
+      <div class="up"><button id="up"><i id="up1" class="fa-solid fa-arrow-up"></i></button></div>
+      <div class="down"><button id="down"><i id="down1" class="fa-solid fa-arrow-down"></i></button></div>
+    </div>
+  </div>
+
+  <script src="call App.js"></script>
+</body>
+</html>
